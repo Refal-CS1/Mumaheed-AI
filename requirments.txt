@@ -1,4 +1,4 @@
 streamlit
-interface-sdk
+inference-sdk
 pillow
 numpy
