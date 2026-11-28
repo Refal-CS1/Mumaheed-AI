@@ -1,4 +1,0 @@
-streamlit
-inference-sdk
-pillow
-numpy
