@@ -1,5 +1,0 @@
-streamlit
-inference-sdk==1.8.6
-pillow
-numpy
-
